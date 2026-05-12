@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIDS Detection API</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 700px;
+            background: #111827;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+        }
+
+        h1 {
+            color: #22c55e;
+            margin-bottom: 20px;
+            font-size: 42px;
+        }
+
+        p {
+            color: #cbd5e1;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .status {
+            display: inline-block;
+            background: #22c55e;
+            color: black;
+            padding: 10px 20px;
+            border-radius: 999px;
+            font-weight: bold;
+        }
+
+        .endpoint {
+            margin-top: 30px;
+            background: #1e293b;
+            padding: 15px;
+            border-radius: 10px;
+            color: #38bdf8;
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>NIDS MODEL API</h1>
+
+        <p>
+            Railway deployment successful.
+        </p>
+
+        <div class="status">
+            API RUNNING
+        </div>
+
+        <div class="endpoint">
+            POST /predict
+        </div>
+    </div>
+
+</body>
+</html>
